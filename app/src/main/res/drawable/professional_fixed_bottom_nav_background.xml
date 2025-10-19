@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    
+    <!-- Main background - professional solid design -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#1A1E2F" />
+        </shape>
+    </item>
+    
+    <!-- Top border highlight -->
+    <item android:top="0dp" android:left="0dp" android:right="0dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#2D3748" />
+            <size android:height="2dp" />
+        </shape>
+    </item>
+    
+    <!-- Subtle gradient overlay for depth -->
+    <item android:top="2dp" android:left="0dp" android:right="0dp" android:bottom="0dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:startColor="#05667EEA"
+                android:endColor="#00667EEA"
+                android:angle="90"
+                android:type="linear" />
+        </shape>
+    </item>
+    
+    <!-- Professional accent line -->
+    <item android:top="0dp" android:left="0dp" android:right="0dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#1A1E2F" />
+            <size android:height="1dp" />
+        </shape>
+    </item>
+    
+</layer-list>

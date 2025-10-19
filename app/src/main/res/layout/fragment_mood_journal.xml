@@ -1,0 +1,431 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/gradient_mood_enhanced"
+    tools:context=".fragments.MoodJournalFragment">
+
+    <!-- Scrollable Content -->
+    <ScrollView
+        android:id="@+id/scroll_view"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingBottom="100dp">
+
+            <!-- Header Section -->
+            <LinearLayout
+                android:id="@+id/header_section"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="24dp"
+                android:layout_marginEnd="24dp"
+                android:layout_marginTop="55dp"
+                android:orientation="vertical"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <!-- Title -->
+                <TextView
+                    android:id="@+id/tv_header_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Mood Journal"
+                    android:textColor="@color/surface_light"
+                    android:textStyle="bold"
+                    android:textSize="32sp"
+                    android:fontFamily="@font/titillium_web"
+                    android:letterSpacing="0.01"
+                    android:shadowColor="#40000000"
+                    android:shadowDx="2"
+                    android:shadowDy="2"
+                    android:shadowRadius="4" />
+
+                <!-- Subtitle -->
+                <TextView
+                    android:id="@+id/tv_subtitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="Track your daily emotions"
+                    android:textColor="#9CA3AF"
+                    android:textSize="16sp"
+                    android:fontFamily="@font/titillium_web"
+                    android:letterSpacing="0.005" />
+
+            </LinearLayout>
+
+            <!-- Emoji Selector Card -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/card_emoji_selector"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="24dp"
+                android:layout_marginEnd="24dp"
+                android:layout_marginTop="24dp"
+                app:cardCornerRadius="24dp"
+                app:cardElevation="12dp"
+                app:cardBackgroundColor="#1F2937"
+                app:strokeWidth="1dp"
+                app:strokeColor="#374151"
+                app:layout_constraintTop_toBottomOf="@id/header_section"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="#252B3D"
+                    android:orientation="vertical"
+                    android:padding="24dp">
+
+                    <!-- How are you feeling? -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center_horizontal"
+                        android:layout_marginBottom="20dp"
+                        android:fontFamily="@font/titillium_web"
+                        android:text="How are you feeling today?"
+                        android:textAppearance="@style/TextAppearance.Material3.TitleLarge"
+                        android:textColor="@color/surface_light"
+                        android:textStyle="bold" />
+
+                    <!-- Emoji Selector -->
+                    <LinearLayout
+                        android:id="@+id/mood_selection_container"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="20dp"
+                        android:gravity="center"
+                        android:orientation="horizontal">
+
+                        <!-- Very Happy -->
+                        <FrameLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginHorizontal="4dp"
+                            android:layout_weight="1">
+
+                            <androidx.cardview.widget.CardView
+                                android:layout_width="60dp"
+                                android:layout_height="60dp"
+                                android:layout_gravity="center"
+                                app:cardBackgroundColor="#374151"
+                                app:cardCornerRadius="16dp"
+                                app:cardElevation="4dp">
+
+                                <TextView
+                                    android:id="@+id/btn_mood_very_happy"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="match_parent"
+                                    android:background="?attr/selectableItemBackgroundBorderless"
+                                    android:clickable="true"
+                                    android:focusable="true"
+                                    android:gravity="center"
+                                    android:text="😄"
+                                    android:textSize="32sp" />
+
+                            </androidx.cardview.widget.CardView>
+
+                            <ImageView
+                                android:id="@+id/iv_check_very_happy"
+                                android:layout_width="20dp"
+                                android:layout_height="20dp"
+                                android:layout_gravity="bottom|end"
+                                android:layout_marginEnd="8dp"
+                                android:layout_marginBottom="8dp"
+                                android:background="@drawable/check_indicator_bg"
+                                android:padding="2dp"
+                                android:src="@drawable/ic_check_circle"
+                                android:visibility="gone"
+                                app:tint="#10B981" />
+
+                        </FrameLayout>
+
+                        <!-- Happy -->
+                        <FrameLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginHorizontal="4dp"
+                            android:layout_weight="1">
+
+                            <androidx.cardview.widget.CardView
+                                android:layout_width="60dp"
+                                android:layout_height="60dp"
+                                android:layout_gravity="center"
+                                app:cardBackgroundColor="#374151"
+                                app:cardCornerRadius="16dp"
+                                app:cardElevation="4dp">
+
+                                <TextView
+                                    android:id="@+id/btn_mood_happy"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="match_parent"
+                                    android:background="?attr/selectableItemBackgroundBorderless"
+                                    android:clickable="true"
+                                    android:focusable="true"
+                                    android:gravity="center"
+                                    android:text="😊"
+                                    android:textSize="32sp" />
+
+                            </androidx.cardview.widget.CardView>
+
+                            <ImageView
+                                android:id="@+id/iv_check_happy"
+                                android:layout_width="20dp"
+                                android:layout_height="20dp"
+                                android:layout_gravity="bottom|end"
+                                android:layout_marginEnd="8dp"
+                                android:layout_marginBottom="8dp"
+                                android:background="@drawable/check_indicator_bg"
+                                android:padding="2dp"
+                                android:src="@drawable/ic_check_circle"
+                                android:visibility="gone"
+                                app:tint="#10B981" />
+
+                        </FrameLayout>
+
+                        <!-- Neutral -->
+                        <FrameLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginHorizontal="4dp"
+                            android:layout_weight="1">
+
+                            <androidx.cardview.widget.CardView
+                                android:layout_width="60dp"
+                                android:layout_height="60dp"
+                                android:layout_gravity="center"
+                                app:cardBackgroundColor="#374151"
+                                app:cardCornerRadius="16dp"
+                                app:cardElevation="4dp">
+
+                                <TextView
+                                    android:id="@+id/btn_mood_neutral"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="match_parent"
+                                    android:background="?attr/selectableItemBackgroundBorderless"
+                                    android:clickable="true"
+                                    android:focusable="true"
+                                    android:gravity="center"
+                                    android:text="😐"
+                                    android:textSize="32sp" />
+
+                            </androidx.cardview.widget.CardView>
+                            
+
+                            <ImageView
+                                android:id="@+id/iv_check_neutral"
+                                android:layout_width="20dp"
+                                android:layout_height="20dp"
+                                android:layout_gravity="bottom|end"
+                                android:layout_marginEnd="8dp"
+                                android:layout_marginBottom="8dp"
+                                android:background="@drawable/check_indicator_bg"
+                                android:padding="2dp"
+                                android:src="@drawable/ic_check_circle"
+                                android:visibility="gone"
+                                app:tint="#10B981" />
+
+                        </FrameLayout>
+
+                        <!-- Sad -->
+                        <FrameLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginHorizontal="4dp"
+                            android:layout_weight="1">
+
+                            <androidx.cardview.widget.CardView
+                                android:layout_width="60dp"
+                                android:layout_height="60dp"
+                                android:layout_gravity="center"
+                                app:cardBackgroundColor="#374151"
+                                app:cardCornerRadius="16dp"
+                                app:cardElevation="4dp">
+
+                                <TextView
+                                    android:id="@+id/btn_mood_sad"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="match_parent"
+                                    android:background="?attr/selectableItemBackgroundBorderless"
+                                    android:clickable="true"
+                                    android:focusable="true"
+                                    android:gravity="center"
+                                    android:text="😢"
+                                    android:textSize="32sp" />
+
+                            </androidx.cardview.widget.CardView>
+
+                            <ImageView
+                                android:id="@+id/iv_check_sad"
+                                android:layout_width="20dp"
+                                android:layout_height="20dp"
+                                android:layout_gravity="bottom|end"
+                                android:layout_marginEnd="8dp"
+                                android:layout_marginBottom="8dp"
+                                android:background="@drawable/check_indicator_bg"
+                                android:padding="2dp"
+                                android:src="@drawable/ic_check_circle"
+                                android:visibility="gone"
+                                app:tint="#10B981" />
+
+                        </FrameLayout>
+
+                        <!-- Angry -->
+                        <FrameLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginHorizontal="4dp"
+                            android:layout_weight="1">
+
+                            <androidx.cardview.widget.CardView
+                                android:layout_width="60dp"
+                                android:layout_height="60dp"
+                                android:layout_gravity="center"
+                                app:cardBackgroundColor="#374151"
+                                app:cardCornerRadius="16dp"
+                                app:cardElevation="4dp">
+
+                                <TextView
+                                    android:id="@+id/btn_mood_angry"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="match_parent"
+                                    android:background="?attr/selectableItemBackgroundBorderless"
+                                    android:clickable="true"
+                                    android:focusable="true"
+                                    android:gravity="center"
+                                    android:text="😠"
+                                    android:textSize="32sp" />
+
+
+
+                            </androidx.cardview.widget.CardView>
+
+
+                            <ImageView
+                                android:id="@+id/iv_check_angry"
+                                android:layout_width="20dp"
+                                android:layout_height="20dp"
+                                android:layout_gravity="bottom|end"
+                                android:layout_marginEnd="8dp"
+                                android:layout_marginBottom="8dp"
+                                android:background="@drawable/check_indicator_bg"
+                                android:padding="2dp"
+                                android:src="@drawable/ic_check_circle"
+                                android:visibility="gone"
+                                app:tint="#10B981" />
+
+                        </FrameLayout>
+
+                    </LinearLayout>
+
+                    <!-- Note Title -->
+                    <TextView
+                        android:id="@+id/tv_mood_note_title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Add a Note (Optional)"
+                        android:textColor="#FFFFFF"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:fontFamily="@font/titillium_web"
+                        android:layout_marginBottom="8dp" />
+
+                    <!-- Note Input -->
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:id="@+id/til_mood_note"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="20dp"
+                        app:boxBackgroundColor="#374151"
+                        app:boxBackgroundMode="filled"
+                        app:boxCornerRadiusBottomEnd="16dp"
+                        app:boxCornerRadiusBottomStart="16dp"
+                        app:boxCornerRadiusTopEnd="16dp"
+                        app:boxCornerRadiusTopStart="16dp"
+                        app:boxStrokeColor="#667EEA"
+                        app:boxStrokeWidth="2dp"
+                        app:hintTextColor="@color/white">
+
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/et_mood_note"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/titillium_web"
+                            android:inputType="textCapSentences|textMultiLine"
+                            android:maxLines="3"
+                            android:textColor="@color/white"
+                            android:textColorHint="@color/white"
+                            android:textSize="16sp" />
+
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <!-- Save Button -->
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_save_mood"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/professional_button_primary"
+                        android:fontFamily="@font/titillium_web"
+                        android:letterSpacing="0.01"
+                        android:text="Save Mood Entry"
+                        android:textColor="@color/white"
+                        android:textStyle="bold"
+                        app:backgroundTint="@android:color/transparent"
+                        app:cornerRadius="12dp"
+                        app:elevation="4dp" />
+
+                </LinearLayout>
+
+            </androidx.cardview.widget.CardView>
+
+            <!-- Past Moods Header -->
+            <TextView
+                android:id="@+id/tv_past_moods_header"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="24dp"
+                android:layout_marginTop="32dp"
+                android:text="Past Mood Entries"
+                android:textAppearance="@style/TextAppearance.Material3.TitleLarge"
+                android:textColor="@color/surface_light"
+                android:textStyle="bold"
+                android:fontFamily="@font/titillium_web"
+                android:letterSpacing="0.01"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/card_emoji_selector" />
+
+            <!-- Past Moods List -->
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recycler_view_past_moods"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="20dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginEnd="20dp"
+                android:layout_marginBottom="32dp"
+                android:clipToPadding="false"
+                android:nestedScrollingEnabled="false"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tv_past_moods_header"
+                tools:listitem="@layout/item_mood_entry" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

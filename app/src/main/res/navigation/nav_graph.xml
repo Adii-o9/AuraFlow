@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_habits">
+
+    <fragment
+        android:id="@+id/nav_habits"
+        android:name="com.example.auraflow.fragments.HabitTrackerFragment"
+        android:label="@string/nav_habits"
+        tools:layout="@layout/fragment_habit_tracker">
+        
+        <action
+            android:id="@+id/action_habits_to_mood"
+            app:destination="@id/nav_mood" />
+            
+        <action
+            android:id="@+id/action_habits_to_settings"
+            app:destination="@id/nav_settings" />
+    </fragment>
+    
+    <fragment
+        android:id="@+id/nav_mood"
+        android:name="com.example.auraflow.fragments.MoodJournalFragment"
+        android:label="@string/nav_mood"
+        tools:layout="@layout/fragment_mood_journal">
+        
+        <action
+            android:id="@+id/action_mood_to_habits"
+            app:destination="@id/nav_habits" />
+            
+        <action
+            android:id="@+id/action_mood_to_settings"
+            app:destination="@id/nav_settings" />
+    </fragment>
+    
+    <fragment
+        android:id="@+id/nav_settings"
+        android:name="com.example.auraflow.fragments.SettingsFragment"
+        android:label="@string/nav_settings"
+        tools:layout="@layout/fragment_settings">
+        
+        <action
+            android:id="@+id/action_settings_to_habits"
+            app:destination="@id/nav_habits" />
+            
+        <action
+            android:id="@+id/action_settings_to_mood"
+            app:destination="@id/nav_mood" />
+    </fragment>
+
+</navigation>
+

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Larger max height for onboarding illustration (tablets) -->
+    <dimen name="onboard_illustration_max_height">360dp</dimen>
+    <dimen name="onboard_illustration_max_width">480dp</dimen>
+</resources>
+

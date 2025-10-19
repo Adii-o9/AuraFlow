@@ -1,0 +1,101 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.AuraFlow" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <item name="colorPrimary">@color/primary_blue</item>
+        <item name="colorPrimaryVariant">@color/primary_blue_dark</item>
+        <item name="colorOnPrimary">@color/surface_light</item>
+        <item name="colorSecondary">@color/accent_purple</item>
+        <item name="colorSecondaryVariant">@color/accent_purple_light</item>
+        <item name="colorOnSecondary">@color/surface_light</item>
+        <item name="android:colorBackground">@color/background_light</item>
+        <item name="colorSurface">@color/surface_light</item>
+        <item name="colorSurfaceVariant">@color/surface_light_elevated</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorOnBackground">@color/text_primary</item>
+        
+        <!-- Typography improvements -->
+        <item name="textAppearanceHeadline1">@style/TextAppearance.Material3.HeadlineLarge</item>
+        <item name="textAppearanceHeadline2">@style/TextAppearance.Material3.HeadlineMedium</item>
+        <item name="textAppearanceHeadline3">@style/TextAppearance.Material3.HeadlineSmall</item>
+        <item name="textAppearanceHeadline4">@style/TextAppearance.Material3.TitleLarge</item>
+        <item name="textAppearanceHeadline5">@style/TextAppearance.Material3.TitleMedium</item>
+        <item name="textAppearanceHeadline6">@style/TextAppearance.Material3.TitleSmall</item>
+        <item name="textAppearanceBody1">@style/TextAppearance.Material3.BodyLarge</item>
+        <item name="textAppearanceBody2">@style/TextAppearance.Material3.BodyMedium</item>
+        <item name="textAppearanceCaption">@style/TextAppearance.Material3.BodySmall</item>
+        <item name="android:fontFamily">@font/titillium_web</item>
+    </style>
+
+    <style name="Theme.AuraFlow" parent="Base.Theme.AuraFlow" />
+    
+    <!-- Custom text styles for better readability -->
+    <style name="TextAppearance.AuraFlow.Headline" parent="TextAppearance.Material3.HeadlineLarge">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">@font/titillium_web</item>
+        <item name="android:fontWeight">600</item>
+    </style>
+    
+    <style name="TextAppearance.AuraFlow.Title" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">@font/titillium_web</item>
+        <item name="android:fontWeight">500</item>
+    </style>
+    
+    <style name="TextAppearance.AuraFlow.Body" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">@font/titillium_web</item>
+        <item name="android:lineSpacingMultiplier">1.2</item>
+    </style>
+    
+    <style name="TextAppearance.AuraFlow.Caption" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+
+    <!-- Professional Bottom Navigation Text Styles -->
+    <style name="BottomNavTextActive" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:fontFamily">@font/titillium_web</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.01</item>
+        <item name="android:textColor">@color/primary_blue</item>
+        <item name="android:textSize">13sp</item>
+    </style>
+
+    <style name="BottomNavTextInactive" parent="TextAppearance.Material3.LabelSmall">
+        <item name="android:fontFamily">@font/titillium_web</item>
+        <item name="android:letterSpacing">0.005</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+
+    <!-- Modern Button Styles -->
+    <style name="Button.Modern.Primary" parent="Widget.Material3.Button">
+        <item name="android:background">@drawable/button_modern_primary</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:fontFamily">@font/titillium_web</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.01</item>
+        <item name="android:paddingHorizontal">24dp</item>
+        <item name="android:paddingVertical">16dp</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:elevation">6dp</item>
+    </style>
+
+    <style name="Button.Modern.Secondary" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:textColor">@color/primary_blue</item>
+        <item name="strokeColor">@color/primary_blue</item>
+        <item name="strokeWidth">2dp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.01</item>
+        <item name="cornerRadius">12dp</item>
+    </style>
+
+    <style name="FAB.Modern" parent="Widget.Material3.FloatingActionButton.Primary">
+        <item name="android:background">@drawable/fab_modern_gradient</item>
+        <item name="elevation">12dp</item>
+        <item name="pressedTranslationZ">16dp</item>
+    </style>
+
+</resources>

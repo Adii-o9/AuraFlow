@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Default max height for onboarding illustration (phones) -->
+    <dimen name="onboard_illustration_max_height">220dp</dimen>
+    <dimen name="onboard_illustration_max_width">320dp</dimen>
+    
+    <!-- Dialog dimensions -->
+    <dimen name="dialog_padding">16dp</dimen>
+</resources>
+
